@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ismael Perales Saucedo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <span class="logo">IPS</span>
+      <div class="nav-links">
+        <a href="#perfil">Perfil</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#educacion">Educaci&oacute;n</a>
+        <a href="#habilidades">Habilidades</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <img src="fotoperfil.jpeg" alt="Ismael Perales Saucedo" class="profile-photo" />
+      <p class="greeting">Hola, soy</p>
+      <h1>Ismael Perales <span>Saucedo</span></h1>
+      <p class="role">Estudiante de Ingenier&iacute;a en Programaci&oacute;n</p>
+      <button class="btn" style="background:transparent;border:2px solid #D4A017;color:#D4A017;" onclick="openViewer('https://www.ucampus.lat')">uCampus</button>
+    </section>
+
+    <!-- PERFIL -->
+    <section id="perfil">
+      <h2>Perfil Profesional</h2>
+      <p>Estudiante / ingeniero en programaci&oacute;n, organizado y con facilidad para trabajar en equipo. Con inter&eacute;s en desarrollar habilidades profesionales y aportar soluciones eficientes en el &aacute;rea laboral.</p>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section id="experiencia">
+      <h2>Experiencia Laboral</h2>
+      <div class="card" style="max-width:500px;">
+        <h3>Big Juan</h3>
+        <p style="color:#D4A017;font-size:0.8rem;margin-bottom:0.5rem;">Jefe de Meseros</p>
+        <p>Mesero, bar tender y liderazgo del equipo de sala.</p>
+      </div>
+    </section>
+
+    <!-- EDUCACIÓN -->
+    <section id="educacion">
+      <h2>Educaci&oacute;n</h2>
+      <div class="card" style="max-width:500px;">
+        <h3>Universidad Carolina</h3>
+        <p style="color:#D4A017;font-size:0.8rem;margin-bottom:0.5rem;">Bachillerato &mdash; Programaci&oacute;n &nbsp;|&nbsp; 2023 &ndash; 2026</p>
+        <p>Carrera enfocada en desarrollo de software y soluci&oacute;n de problemas tecnol&oacute;gicos.</p>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="cards">
+        <div class="card"><p>&#10003; Trabajo en equipo</p></div>
+        <div class="card"><p>&#10003; Comunicaci&oacute;n efectiva</p></div>
+        <div class="card"><p>&#10003; Manejo de herramientas digitales</p></div>
+        <div class="card"><p>&#10003; Resoluci&oacute;n de problemas</p></div>
+        <div class="card"><p>&#10003; Adaptabilidad</p></div>
+      </div>
+      <h3 style="color:#fff;font-size:1rem;margin-top:2rem;margin-bottom:0.75rem;">Idiomas</h3>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+        <span class="tag">Espa&ntilde;ol &mdash; Nativo</span>
+        <span class="tag">Ingl&eacute;s &mdash; B&aacute;sico / Intermedio</span>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <p>2026 Ismael Perales Saucedo</p>
+    <div>
+      <a href="https://github.com/IsmaelPrales" target="_blank">GitHub</a>
+      <a href="tel:+528447824885">+52 844 782 4885</a>
+    </div>
+  </footer>
+
+  <!-- MODAL VISOR -->
+  <div id="viewer-overlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:999;display:none;flex-direction:column;">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:0.75rem 1.25rem;background:#1a1a1a;border-bottom:1px solid #333;">
+      <span style="color:#D4A017;font-weight:700;font-size:0.9rem;">ucampus.lat</span>
+      <button onclick="closeViewer()" style="background:none;border:none;color:#aaa;font-size:1.4rem;cursor:pointer;line-height:1;">&times;</button>
+    </div>
+    <iframe id="viewer-frame" src="" style="flex:1;border:none;width:100%;height:100%;"></iframe>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
